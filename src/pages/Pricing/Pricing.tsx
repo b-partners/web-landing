@@ -54,7 +54,7 @@ const plans: Plan[] = [
     name: "À l'usage",
     who: 'Pour tester ou pour un besoin ponctuel',
     icon: <ClockIcon />,
-    price: { monthly: '10 €', yearly: '10 €' },
+    price: { monthly: '29 €', yearly: '29 €' },
     suffix: '/ analyse',
     ht: 'Prix HT · aucun abonnement',
     ctaLabel: 'Tester sans engagement',
